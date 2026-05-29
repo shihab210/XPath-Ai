@@ -1,0 +1,6 @@
+{
+  "name": "XPATH",
+  "description": "Multi-lingual AI-powered Book Summarizer and Photo Analytics assistant featuring high-fidelity Clean, Material Express, and 3D Glassmorphic design styles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
